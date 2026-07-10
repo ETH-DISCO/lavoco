@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Outputs and caches
+output/
+build/
+cache/
+wandb/
+*.log
+
+# Model and audio artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.wav
+*.flac
+
+.DS_Store
+.env

@@ -1,0 +1,15 @@
+torch>=2.1
+transformers>=4.40
+accelerate>=0.28
+datasets>=2.18
+huggingface_hub>=0.23
+xcodec2
+openai-whisper
+librosa
+soundfile
+numpy
+requests
+wandb
+
+# Optional, speeds up attention on supported GPUs:
+#   pip install flash-attn --no-build-isolation
